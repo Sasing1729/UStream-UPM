@@ -1,0 +1,28 @@
+{
+  "name": "com.sasing1729.ustream",
+  "version": "0.1.0",
+  "unity": "6000.6",
+  "unityRelease": "12f1",
+  "displayName": "UStream",
+  "description": "Observe changes to Unity Entities components and dynamic buffers with R3, and synchronize ECS data with observable collections. Install R3 and ObservableCollections.R3 separately using the dependency guide.",
+  "keywords": [
+    "ecs",
+    "entities",
+    "reactive",
+    "observable"
+  ],
+  "category": "Scripting",
+  "dependencies": {
+    "com.unity.entities": "6.6.0",
+    "com.unity.collections": "6.6.0",
+    "com.unity.burst": "2.0.0",
+    "com.unity.mathematics": "1.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sasing1729/UStream-UPM.git"
+  },
+  "author": {
+    "name": "Sasing1729"
+  }
+}

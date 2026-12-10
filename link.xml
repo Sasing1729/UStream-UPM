@@ -1,0 +1,13 @@
+<linker>
+  <!-- UStream の Manager は MakeGenericType で動的生成されるため、
+       strip されないよう明示的に保持する。 -->
+  <assembly fullname="UStream">
+    <type fullname="UStream.Internal.ComponentCDCManager`1" preserve="all"/>
+    <type fullname="UStream.Internal.BufferCDCManager`1" preserve="all"/>
+    <type fullname="UStream.Internal.EnableableStateManager`1" preserve="all"/>
+    <type fullname="UStream.Internal.EnableableBufferStateManager`1" preserve="all"/>
+    <type fullname="UStream.Internal.SyncBufferManagerBase`2" preserve="all"/>
+    <type fullname="UStream.Internal.SyncEntityCollectionManagerBase`2" preserve="all"/>
+    <type fullname="UStream.Internal.SyncImmediateEntityCollectionManagerBase`2" preserve="all"/>
+  </assembly>
+</linker>

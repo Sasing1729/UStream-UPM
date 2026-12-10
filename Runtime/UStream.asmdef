@@ -1,0 +1,23 @@
+{
+  "name": "UStream",
+  "rootNamespace": "",
+  "references": [
+    "Unity.Entities",
+    "Unity.Collections",
+    "Unity.Burst",
+    "Unity.Mathematics"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": true,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "ObservableCollections.R3.dll",
+    "R3.dll",
+    "ObservableCollections.dll"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

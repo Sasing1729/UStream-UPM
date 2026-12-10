@@ -1,0 +1,23 @@
+UStream — Third-Party Notices
+
+These third-party packages are installed separately from their upstream sources. Their original terms apply to the respective packages.
+
+Cysharp — R3 for Unity (com.cysharp.r3) and R3 (NuGet)
+License: MIT
+https://github.com/Cysharp/R3/blob/c6f8a932d9b8e771a9f405e6d72058a21ce0b457/LICENSE
+
+Cysharp — ObservableCollections and ObservableCollections.R3 (NuGet)
+License: MIT
+https://github.com/Cysharp/ObservableCollections/blob/master/LICENSE
+
+NuGetForUnity contributors — NuGetForUnity (installation tool)
+License: MIT
+https://github.com/GlitchEnzo/NuGetForUnity/blob/master/LICENSE
+
+Microsoft and .NET contributors — transitive NuGet dependencies
+License: MIT
+Microsoft.Bcl.TimeProvider: https://www.nuget.org/packages/Microsoft.Bcl.TimeProvider/10.0.11
+System.Threading.Channels: https://www.nuget.org/packages/System.Threading.Channels/10.0.11
+System.ComponentModel.Annotations: https://www.nuget.org/packages/System.ComponentModel.Annotations/5.0.0
+
+Unity's Entities, Collections, Burst, and Mathematics are obtained through Unity Package Manager. See the terms supplied with each package.
